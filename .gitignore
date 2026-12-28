@@ -1,0 +1,6 @@
+config/.puzzle_cache
+/*.mrpack
+/*.zip
+/dist/
+.DS_Store
+Thumbs.db

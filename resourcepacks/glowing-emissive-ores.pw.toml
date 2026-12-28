@@ -1,0 +1,13 @@
+name = "Glowing Emissive Ores"
+filename = "GEO - v1.96.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/l8XRSfMu/versions/MqEqQ7mo/GEO%20-%20v1.96.0.zip"
+hash-format = "sha512"
+hash = "57df03bb46167c66acbac6db149e51875df1a90e81868d0afb451ab79631e73fa277c34cdd9a8f6031b5d9715f22d82fa09a412c0cc42ee01230f0554d52e474"
+
+[update]
+[update.modrinth]
+mod-id = "l8XRSfMu"
+version = "MqEqQ7mo"
