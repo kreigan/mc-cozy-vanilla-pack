@@ -16,8 +16,17 @@ hash = "6ed9670f0978f078b2b8e4c525d8ffac3e4f42352abbb234b477d8837c69c44b"
 preserve = true
 
 [[files]]
+file = "config/defaultoptions/options.txt"
+hash = "33dd67cc9f020d9d221b6b07c4f2f5640eb94fdff74ec87e6560c4292676798a"
+
+[[files]]
 file = "config/fallingtree.json"
 hash = "557f56989a30ef4a486510d46731701cbeea9787d9b8c457e4f237b9fe27ccf9"
+preserve = true
+
+[[files]]
+file = "config/iris.properties"
+hash = "59ba0ec7dc8287cae80f52ac64585e085657aa272464eb059f35595e2d633a4b"
 preserve = true
 
 [[files]]
@@ -41,11 +50,6 @@ hash = "394030f614ec2081350023cc8f8b25f8210894bb8950da36f8364a8fe8893a6e"
 metafile = true
 
 [[files]]
-file = "mods/animatica.pw.toml"
-hash = "7749a788cd34e08e2280dc5e05db1bbf375d7a184d787f682f7df19709a754e3"
-metafile = true
-
-[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "ff1763afa21669a76a9ca65735944986ec4ef7a0d440b98ee2154aafa46356c8"
 metafile = true
@@ -53,6 +57,11 @@ metafile = true
 [[files]]
 file = "mods/aureljs-paintings.pw.toml"
 hash = "ec89081755e8962d7703662b575139c5fabe0ae2515bad42da17092fa78d9b61"
+metafile = true
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "857831318ac9398a030b9d2d4714c7d142628ce5fb288a12eeb87de55bf028c7"
 metafile = true
 
 [[files]]
@@ -131,11 +140,6 @@ hash = "d53b229a5588d33a8dac8682cba4371b22b2cbe2541c7129506cfbd44daaf6f8"
 metafile = true
 
 [[files]]
-file = "mods/controlify.pw.toml"
-hash = "94436b7e01107ba93bf6aeb37698d47b812fc2c55a437d0a687574b22e7027d1"
-metafile = true
-
-[[files]]
 file = "mods/crash-assistant.pw.toml"
 hash = "a22ba7c148744fe8c1ed7580e95e9a285bd71b2b1c2f66ab9d89c5d43e1498f1"
 metafile = true
@@ -171,13 +175,13 @@ hash = "b32453041250975ffba451f0258eb91de9fa991e2a320fe36c6eafcb1c5742b7"
 metafile = true
 
 [[files]]
-file = "mods/dynamic-fps.pw.toml"
-hash = "7b83af5380faba6641a6fdf27e239eba79846f6b66a65da810860a8cb1e86ee4"
+file = "mods/default-options.pw.toml"
+hash = "024c19f7da29f18d59bfc3dd0344b611e5acdf28f90c0f9e73295f20e67e493f"
 metafile = true
 
 [[files]]
-file = "mods/e4mc.pw.toml"
-hash = "660698779359cf599d42d6c1439990663dcdc67c69298ddd3fd118368ab2f27b"
+file = "mods/dynamic-fps.pw.toml"
+hash = "7b83af5380faba6641a6fdf27e239eba79846f6b66a65da810860a8cb1e86ee4"
 metafile = true
 
 [[files]]
@@ -216,11 +220,6 @@ hash = "dd26729787b6015deb0a5bd0f0d28fb7decb04bd934648885249f27b05e8babb"
 metafile = true
 
 [[files]]
-file = "mods/fabrishot.pw.toml"
-hash = "fcdaaad3ac86edfe8b2dd506b9e1303c70636251fc275f21f7a4a2efa324a8e8"
-metafile = true
-
-[[files]]
 file = "mods/fallingtree.pw.toml"
 hash = "a2ce5d9240b5fdad251561213c2dd44943e8b75232a1b9ded1b02140ed994c78"
 metafile = true
@@ -238,11 +237,6 @@ metafile = true
 [[files]]
 file = "mods/farmers-knives.pw.toml"
 hash = "d64711479eef40851273eebd7ddb0611a9390f2d56ada7502b74b6b5e35e123a"
-metafile = true
-
-[[files]]
-file = "mods/fastquit.pw.toml"
-hash = "4657d883a293eff316a0a2a84da0d8b6f49ca1dee9611c86be513ae96ca33a89"
 metafile = true
 
 [[files]]
@@ -361,11 +355,6 @@ hash = "9962970cabdedf4b667cb0e774e2bcb3f178c338fcd5dc5b2061937725f43cf7"
 metafile = true
 
 [[files]]
-file = "mods/main-menu-credits.pw.toml"
-hash = "fa3e6df3d222c94014c840673aa92455210d404eadceb05dd5ab3ae5a3eab6db"
-metafile = true
-
-[[files]]
 file = "mods/midnightlib.pw.toml"
 hash = "d9d947f6022a0f83df1a91cf63c2cc31eaeabf1570e706855419f8bb72de97e0"
 metafile = true
@@ -411,11 +400,6 @@ hash = "cda48efd057d3682a962ddc1149486500f394fb8f1be98f5101658795a2020e9"
 metafile = true
 
 [[files]]
-file = "mods/optigui.pw.toml"
-hash = "08b89b53c392b5fa29198418df8598404d93c58eae40d432caed797c828adbd5"
-metafile = true
-
-[[files]]
 file = "mods/paginatedadvancements.pw.toml"
 hash = "f8231b6ff29c1ff27d5acd191929609e98706c498abe61369db53554b0638548"
 metafile = true
@@ -438,11 +422,6 @@ metafile = true
 [[files]]
 file = "mods/prickle.pw.toml"
 hash = "d86cafdbc512b249aae2a9a5ce9d99e4254694e631efed19454241ca80dde993"
-metafile = true
-
-[[files]]
-file = "mods/puzzle.pw.toml"
-hash = "3cbdb02ff4be022d7e0f9b82cd64a36669d5986d7ed3ddcf7bcdbacc0b1b4b2a"
 metafile = true
 
 [[files]]
@@ -473,11 +452,6 @@ metafile = true
 [[files]]
 file = "mods/servercore.pw.toml"
 hash = "16a351dac4db6e5b8035f56090710a227d33482797ef5bcc09a367099304be74"
-metafile = true
-
-[[files]]
-file = "mods/skyboxify.pw.toml"
-hash = "eaaba7e31678172acd73bcaf684528317703f8637c0cc16e382e7e034641a6b8"
 metafile = true
 
 [[files]]
@@ -541,18 +515,8 @@ hash = "610e5e08a034d7fdda17d17f37853c1abf19f94425e0a831ced52fccb6ccb063"
 metafile = true
 
 [[files]]
-file = "resourcepacks/chat-reporting-helper.pw.toml"
-hash = "e8a4a5ded3fd3ad71f8882d870541a3edf5d8286d9182e9fd8c5990e570e7463"
-metafile = true
-
-[[files]]
 file = "resourcepacks/emissive-glowing-ores.pw.toml"
 hash = "a7cd15236f07ecec926b6399bf04c78403dd35384203dd4628eae6be831e0989"
-metafile = true
-
-[[files]]
-file = "resourcepacks/fast-better-grass.pw.toml"
-hash = "b6643cac68927881baa84fa7f348a2d60b6d2f901b4612c7a8c4ad882f90f23b"
 metafile = true
 
 [[files]]
@@ -566,20 +530,6 @@ hash = "64f90fd9619a092a8a5493d6ad9605bc5fec13f50f02feef1dcf47c9496a80bd"
 metafile = true
 
 [[files]]
-file = "resourcepacks/glowing-emissive-ores.pw.toml"
-hash = "e30d52cc277f00daac4e4366de55b5306d0edfac7b8a9ce29c349cd50b2b3f39"
-metafile = true
-
-[[files]]
-file = "resourcepacks/translations-for-sodium.pw.toml"
-hash = "b5dda5a60fc15dafd4b8b7d87d923ff46fa9770c72b5f1ae90b9bff82d3d3b5b"
-metafile = true
-
-[[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
 hash = "b769a2f7ef2fa754224c5068491e79d02c0c85e0bc326fc05247f18315cc866b"
 metafile = true
-
-[[files]]
-file = "verify.py"
-hash = "155f6ef9fee96744891419de892385572c40ca94c2e1db5413793d7a740d64cf"
