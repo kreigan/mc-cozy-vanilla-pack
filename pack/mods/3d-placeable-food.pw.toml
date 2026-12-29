@@ -1,13 +1,13 @@
 name = "3D Placeable Food"
-filename = "3d-placeable-food-3.0.1-fabric-1.21.11.jar"
+filename = "3d_placeable_food-3.0.2-fabric-26.2-26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/MFgnFY8Z/versions/HJG8eqim/3d-placeable-food-3.0.1-fabric-1.21.11.jar"
+url = "https://cdn.modrinth.com/data/MFgnFY8Z/versions/RRYA6HjI/3d_placeable_food-3.0.2-fabric-26.2-26.3.jar"
 hash-format = "sha512"
-hash = "592e10c3509bd4d901c00310f33105fd081db4aa38e0e53eeb8f40bc52c3686b097ecf031654c33d3dacd0c36438760e398cc305d39cbcb87445c5d4d595a9b7"
+hash = "397787c02af013d2803fbfa9fbce2daa1a92270d1c284f1470066be88a47831752f41487eacae8e2e86426524e76f2c8b727c85c0a065c7b8e828596b268edf8"
 
 [update]
 [update.modrinth]
 mod-id = "MFgnFY8Z"
-version = "HJG8eqim"
+version = "RRYA6HjI"

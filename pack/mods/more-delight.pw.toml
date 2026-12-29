@@ -1,13 +1,13 @@
 name = "More Delight (for Farmer's Delight)"
-filename = "moredelight-25.12.10-1.21.11-fabric.jar"
+filename = "moredelight-26.12.22-26.3-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/znHQQtuU/versions/SO4Cat6L/moredelight-25.12.10-1.21.11-fabric.jar"
+url = "https://cdn.modrinth.com/data/znHQQtuU/versions/3nAHjMDh/moredelight-26.12.22-26.3-fabric.jar"
 hash-format = "sha512"
-hash = "876f43131bb761c503587f0be1de46b84629079096623a16c4371bec30fcb555bb3a6342a12a2bf24bf086a589c658ab8cecaf197bcad02df4acad5ded8587e3"
+hash = "9d83319aa03a5cc07cf582cdaa7d6ebcc9eecf7168c2a890e218477df447f96e52403e2d4bb42c6d9834fa6d887e4da00479bc522355587931e0df0e13e67014"
 
 [update]
 [update.modrinth]
 mod-id = "znHQQtuU"
-version = "SO4Cat6L"
+version = "3nAHjMDh"

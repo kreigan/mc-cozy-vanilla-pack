@@ -1,13 +1,13 @@
 name = "Fresh Animations"
-filename = "FreshAnimations_v1.10.3.zip"
+filename = "FreshAnimations_v1.11.3_26.1+.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/50dA9Sha/versions/F9QwVhGH/FreshAnimations_v1.10.3.zip"
+url = "https://cdn.modrinth.com/data/50dA9Sha/versions/2xpwnIdv/FreshAnimations_v1.11.3_26.1%2B.zip"
 hash-format = "sha512"
-hash = "713dd4e810a59d84844e25fa5fb3e36c83ac2e197d5259e16b61d4b4899f1a3f8bacdd4d4e5d0f5cde9a3497fad5e50ccea0c6270898f53f802e340e3fb3e73f"
+hash = "d96aee238767a05f3b8cd1da1f27ecbc5b237bbbcc9b2f136361c6fc7180b48b288fdb06c555db6a43d6a0a848be0592878c1b2dcd63d941b29ca867801ee353"
 
 [update]
 [update.modrinth]
 mod-id = "50dA9Sha"
-version = "F9QwVhGH"
+version = "2xpwnIdv"

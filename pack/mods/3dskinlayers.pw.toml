@@ -1,13 +1,13 @@
 name = "3D Skin Layers"
-filename = "skinlayers3d-fabric-1.10.2-mc1.21.11.jar"
+filename = "skinlayers3d-fabric-1.12.0-mc26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/zV5r3pPn/versions/JS9deRtw/skinlayers3d-fabric-1.10.2-mc1.21.11.jar"
+url = "https://cdn.modrinth.com/data/zV5r3pPn/versions/Dt9uLOmM/skinlayers3d-fabric-1.12.0-mc26.3.jar"
 hash-format = "sha512"
-hash = "44cc43c3e853bc802da9237cc8e8bf199f127c008c2cabe08cd1dba4a671a2020891e02afe274e4f4b615ffb884d770c3eef0b29c0f85b74204a8cc068bf612f"
+hash = "1dde7d0d01bb11019ed52094e09903a75f77f1d12a4c892523f78ae96afd6d5aac585fc111321810c5c5ddb66034f67e7935ec0861a6cd7bca06313993fc4ef8"
 
 [update]
 [update.modrinth]
 mod-id = "zV5r3pPn"
-version = "JS9deRtw"
+version = "Dt9uLOmM"

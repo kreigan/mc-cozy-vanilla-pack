@@ -1,13 +1,13 @@
 name = "Rose Gold Equipment"
-filename = "rosegoldequipment-1.8.9.jar"
+filename = "rosegoldequipment-fabric-mc26.3-1.12.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ZpZffQVs/versions/LLEI8jcf/rosegoldequipment-1.8.9.jar"
+url = "https://cdn.modrinth.com/data/ZpZffQVs/versions/zz8eue7W/rosegoldequipment-fabric-mc26.3-1.12.1.jar"
 hash-format = "sha512"
-hash = "5208956ccec773453ac4175e464907999de19c267219e3909dea486829656e52e9a73a52b3ba4a631bcf9424398f5fbb2bec14f95eb46db5980818d79cf15871"
+hash = "3996d53a95c7844ceddd45c854c341afd94822ac215eb118d89958d0a643940f2c0b1c59a199fe237b3b3580f84c59722c276d1d56bec9f64a1a6db612807276"
 
 [update]
 [update.modrinth]
 mod-id = "ZpZffQVs"
-version = "LLEI8jcf"
+version = "zz8eue7W"

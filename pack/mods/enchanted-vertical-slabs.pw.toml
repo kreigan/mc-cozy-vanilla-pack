@@ -1,13 +1,13 @@
 name = "Enchanted Vertical Slabs"
-filename = "enchanted-vertical-slabs-2.6.5-fabric-mc1.21.11.jar"
+filename = "evs-fabric-26.3-2.8.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/TG1cHkRf/versions/LmDV1Uwd/enchanted-vertical-slabs-2.6.5-fabric-mc1.21.11.jar"
+url = "https://cdn.modrinth.com/data/TG1cHkRf/versions/7LJiE3BD/evs-fabric-26.3-2.8.0.jar"
 hash-format = "sha512"
-hash = "df840d23091cdf027a5b8c6c10f4d1f89cd9e0c33e15290e110f7665491d4823f574ebfbf06ce50fb28f8b07cb0c9a694708b6af9ca49a4cf9e4168f61010c0a"
+hash = "8465c0c8fc3bb2299c939ee76573722a473e33da74a70431479af38411a3ff5db7dec29adef356211e0bbe7a6b32e5403c034ce4d30b588e73dd1a4d111d0079"
 
 [update]
 [update.modrinth]
 mod-id = "TG1cHkRf"
-version = "LmDV1Uwd"
+version = "7LJiE3BD"

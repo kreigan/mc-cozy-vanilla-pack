@@ -1,13 +1,13 @@
 name = "Rustic Delight"
-filename = "rusticdelight-fabric-1.21.11-1.5.4.jar"
+filename = "rusticdelight-fabric-26.3-1.7.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/foa4fGIH/versions/xnEVSkh3/rusticdelight-fabric-1.21.11-1.5.4.jar"
+url = "https://cdn.modrinth.com/data/foa4fGIH/versions/ietejMuZ/rusticdelight-fabric-26.3-1.7.0.jar"
 hash-format = "sha512"
-hash = "2991c8ba73cd49c0ad4af59fe0c5c851ed977d0283f4b3aabc571f8ee0351c3580e60584cf6a135a396b2a0ff753fff0037263d64a2066294f44c6dea0436d49"
+hash = "736b828e78fb14e79a0b57e01e206aa5ddc5bbdfd506bfe99882e17006b9d5488f548b2b49d97f8b92689f49109f2fa79338360df4a8f0dc32151ee30ba14189"
 
 [update]
 [update.modrinth]
 mod-id = "foa4fGIH"
-version = "xnEVSkh3"
+version = "ietejMuZ"

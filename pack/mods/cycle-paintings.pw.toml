@@ -1,13 +1,13 @@
 name = "Cycle Paintings"
-filename = "cyclepaintings-1.21.11-4.1.jar"
+filename = "cyclepaintings-26.3.0-5.0.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/c85whkNB/versions/8xOdwea4/cyclepaintings-1.21.11-4.1.jar"
+url = "https://cdn.modrinth.com/data/c85whkNB/versions/Iwcg00oJ/cyclepaintings-26.3.0-5.0.jar"
 hash-format = "sha512"
-hash = "29fe7ba97b7d8e563666062f863bc6bafb148eb326ec3ecfa618950ff388e6ba32816578cefcd3ddbd64195910d2a16d4a34a1ff091e4927b50d846924f52578"
+hash = "bf11790dda19e2bae4f739d1071e93cdbf7b900a933e7576499901097d2d006008ad68a179bf6fd7e61b94646a275114c0643d2e5a91be15b99c8be7a2057820"
 
 [update]
 [update.modrinth]
 mod-id = "c85whkNB"
-version = "8xOdwea4"
+version = "Iwcg00oJ"

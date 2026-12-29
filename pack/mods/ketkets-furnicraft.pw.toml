@@ -1,13 +1,13 @@
 name = "FurniCraft"
-filename = "ketkets-furnicraft-7.1.jar"
+filename = "furnicraft-v7.8+mod.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/7OgRKPcG/versions/Sln8I7nE/ketkets-furnicraft-7.1.jar"
+url = "https://cdn.modrinth.com/data/7OgRKPcG/versions/DHFYNKkj/furnicraft-v7.8%2Bmod.jar"
 hash-format = "sha512"
-hash = "1888e2def9f67e7222af2ef677b906d60afb5441cd6a0aa96a8475e55dcc7cb4e672bc42ddd74bc0c9a63f05be0595e5039c4f23bdd12ce0e3d22b05021cb6a7"
+hash = "a56c11962037c4c7889daac36027f2cc4e668841b57008963c326b1317669916fa4ef85cb2612bf63dd755eb621f92972657dddbd41912651ece3d5abf0b6069"
 
 [update]
 [update.modrinth]
 mod-id = "7OgRKPcG"
-version = "Sln8I7nE"
+version = "DHFYNKkj"

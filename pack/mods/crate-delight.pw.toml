@@ -1,13 +1,13 @@
 name = "Crate Delight"
-filename = "cratedelight-25.10.11-1.21.7-fabric.jar"
+filename = "cratedelight-26.12.22-26.3-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/9rlXSyLg/versions/IR6GwDZc/cratedelight-25.10.11-1.21.7-fabric.jar"
+url = "https://cdn.modrinth.com/data/9rlXSyLg/versions/P2dwptMV/cratedelight-26.12.22-26.3-fabric.jar"
 hash-format = "sha512"
-hash = "8328dc47d7610ae149c88f5078b3059919ebad3553738464e14aeee8ed887344a2cef13824d8bc18ef7ff5e5dc78b9f0248fe612b4c239b08d119f78cf5f6fcc"
+hash = "861be1c169b94cc4f083f696bba7f6f558b5d639ba062c699c554ff651fedc796600f5fdfdeb4424d531b67dbe8f4b14879460ce61622f5fb25fae50526f07be"
 
 [update]
 [update.modrinth]
 mod-id = "9rlXSyLg"
-version = "IR6GwDZc"
+version = "P2dwptMV"

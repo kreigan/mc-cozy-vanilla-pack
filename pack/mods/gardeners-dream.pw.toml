@@ -1,13 +1,13 @@
 name = "Gardener's Dream"
-filename = "gardeners-dream-2.4.1.jar"
+filename = "gardeners-dream-2.6.1.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/cPfmk5E3/versions/DpEh8uX3/gardeners-dream-2.4.1.jar"
+url = "https://cdn.modrinth.com/data/cPfmk5E3/versions/C6AXp9UR/gardeners-dream-2.6.1.jar"
 hash-format = "sha512"
-hash = "7a9acfe3b327d155a3e828f178b052121a6ca9f3c6fd4c0792e099ffe06942d294941d49c4282e0f65997aad31004913530c400a4cccd72f170fd5f312c1969b"
+hash = "8b4aa80217c3015942253232f0772d1dd59ecd57ca7489011bde6a0104e92c9a05335ee406978fab168ad08643b21f11db7430449df3638094bcce120dd7d6b1"
 
 [update]
 [update.modrinth]
 mod-id = "cPfmk5E3"
-version = "DpEh8uX3"
+version = "C6AXp9UR"

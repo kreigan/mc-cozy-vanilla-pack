@@ -1,13 +1,13 @@
 name = "Storage Delight"
-filename = "storagedelight-25.12.09-1.21.11-fabric.jar"
+filename = "storagedelight-26.10.05-26.3-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/LTTvOp5L/versions/yXBiVgrm/storagedelight-25.12.09-1.21.11-fabric.jar"
+url = "https://cdn.modrinth.com/data/LTTvOp5L/versions/Dvt58c6k/storagedelight-26.10.05-26.3-fabric.jar"
 hash-format = "sha512"
-hash = "eb0d550a99ce6c170a37fb975d21a0f1454927b83d82989aefde24690e31d90659f5985941356a256304fdbef3417ff0075357987fb8c197b93b3f832d5640e2"
+hash = "47a79d3361bbf54b420b4af0fe702cad8219af4b99ea6d08f395dc343d83cc5225c11652f0a39926ca4c32d03850bad2b4a97a53aea1212f6510cdb1d1cfeddc"
 
 [update]
 [update.modrinth]
 mod-id = "LTTvOp5L"
-version = "yXBiVgrm"
+version = "Dvt58c6k"

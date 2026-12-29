@@ -1,13 +1,13 @@
 name = "Too Many Paintings!"
-filename = "toomanypaintings-25.10.20-1.21.2-fabric.jar"
+filename = "toomanypaintings-26.12.22-26.1-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/T8Fpxcl7/versions/Tep6Op9S/toomanypaintings-25.10.20-1.21.2-fabric.jar"
+url = "https://cdn.modrinth.com/data/T8Fpxcl7/versions/gqZXbkQk/toomanypaintings-26.12.22-26.1-fabric.jar"
 hash-format = "sha512"
-hash = "321bd9a416b4758e073fb11caf9a691a59e15f6c0f363d6c9ebb9dfa4c998fb23ff2936886b4a021798a4a424eff76f4990e1447cedd199b1086b1dbd352cfa2"
+hash = "c74da34da6c391bad5207138b7c1de149fe15e5bd2acbe403624a0cd703f923645855b68b1d5e718acceec6a9cc94d76b020134717d8aaa4e421c990b197e594"
 
 [update]
 [update.modrinth]
 mod-id = "T8Fpxcl7"
-version = "Tep6Op9S"
+version = "gqZXbkQk"
