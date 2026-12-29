@@ -1,4 +1,4 @@
-config/.puzzle_cache
+pack/config/.puzzle_cache
 /*.mrpack
 /*.zip
 /dist/

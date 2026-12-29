@@ -1,0 +1,26 @@
+[tools]
+"pipx:pyright" = "latest"
+
+[tasks.precheck]
+description = "Check whether the pack can be upgraded to a target MC version"
+run = "python3 scripts/precheck.py"
+
+[tasks.packw]
+description = "Run packwiz inside pack/"
+dir = "pack"
+run = "packwiz"
+
+[tasks.lint]
+description = "Run ruff linter and formatter checks"
+run = [
+    "uvx ruff check scripts/",
+    "uvx ruff format --check scripts/",
+]
+
+[tasks.typecheck]
+description = "Run pyright strict type check"
+run = "uvx pyright"
+
+[tasks.check]
+description = "Run all lint and type checks"
+depends = ["lint", "typecheck"]
