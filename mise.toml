@@ -5,6 +5,10 @@
 description = "Check whether the pack can be upgraded to a target MC version"
 run = "python3 scripts/precheck.py"
 
+[tasks.deps]
+description = "Check or install missing Modrinth dependencies"
+run = "python3 scripts/check-deps.py"
+
 [tasks.packw]
 description = "Run packwiz inside pack/"
 dir = "pack"
