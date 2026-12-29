@@ -55,11 +55,6 @@ hash = "ff1763afa21669a76a9ca65735944986ec4ef7a0d440b98ee2154aafa46356c8"
 metafile = true
 
 [[files]]
-file = "mods/aureljs-paintings.pw.toml"
-hash = "ec89081755e8962d7703662b575139c5fabe0ae2515bad42da17092fa78d9b61"
-metafile = true
-
-[[files]]
 file = "mods/balm.pw.toml"
 hash = "857831318ac9398a030b9d2d4714c7d142628ce5fb288a12eeb87de55bf028c7"
 metafile = true
@@ -67,11 +62,6 @@ metafile = true
 [[files]]
 file = "mods/beautify-refabricated.pw.toml"
 hash = "416710d4d7d4b6530919c582c0cbaebb94cc8bb443ce52fc377e197780184d37"
-metafile = true
-
-[[files]]
-file = "mods/bedrockify.pw.toml"
-hash = "59777cc20805f8c5216c838644e98000bf283e0d0388141781bb20b79e1b3dd7"
 metafile = true
 
 [[files]]
@@ -122,11 +112,6 @@ metafile = true
 [[files]]
 file = "mods/collective.pw.toml"
 hash = "c2a61b492dd0d7a156e15b7572adb40552b94c09658cc3c6d7faf99288d094c7"
-metafile = true
-
-[[files]]
-file = "mods/comforts.pw.toml"
-hash = "07db8fce5d52ac799aeb81568c17db506608563511cd3432e8778be7069d67af"
 metafile = true
 
 [[files]]
@@ -225,18 +210,8 @@ hash = "a2ce5d9240b5fdad251561213c2dd44943e8b75232a1b9ded1b02140ed994c78"
 metafile = true
 
 [[files]]
-file = "mods/farmers-cutting-biomes-o-plenty.pw.toml"
-hash = "d8d8e3974b2ec305f6389f37a593d56431198cf8fabeb841c1abac5a09677128"
-metafile = true
-
-[[files]]
 file = "mods/farmers-delight-refabricated.pw.toml"
 hash = "d7755503fb3d01fd47eb3a0d2474ef51e1be866ab4c47434b24e58eef894e6ba"
-metafile = true
-
-[[files]]
-file = "mods/farmers-knives.pw.toml"
-hash = "d64711479eef40851273eebd7ddb0611a9390f2d56ada7502b74b6b5e35e123a"
 metafile = true
 
 [[files]]
@@ -360,11 +335,6 @@ hash = "d9d947f6022a0f83df1a91cf63c2cc31eaeabf1570e706855419f8bb72de97e0"
 metafile = true
 
 [[files]]
-file = "mods/mixintrace.pw.toml"
-hash = "b032ec9330da0dbd6d7239c3d604755bad0c5e5cb5c9de46a23d358741bf53b8"
-metafile = true
-
-[[files]]
 file = "mods/modmenu.pw.toml"
 hash = "51ff93e279e03cb3cd77a5be0df777cdcd975d35b5149180d9dc724e47168c76"
 metafile = true
@@ -407,16 +377,6 @@ metafile = true
 [[files]]
 file = "mods/placeholder-api.pw.toml"
 hash = "f90c7332fd1a0b2eae94dabfe4794946ba015f40d0143b7ddbe584ac9e76cdae"
-metafile = true
-
-[[files]]
-file = "mods/polytone.pw.toml"
-hash = "b30fc540be7e8d96d37209585e2cbf2459566b760d656c10712e0b3e2597f42f"
-metafile = true
-
-[[files]]
-file = "mods/portfolio.pw.toml"
-hash = "2ff438909e7cde1b1fdab0dc11b2d1d97452da7a486a8f37593329db191d48d3"
 metafile = true
 
 [[files]]
