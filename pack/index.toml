@@ -165,6 +165,11 @@ hash = "37b073599d01c9e6dd418a83eddbd4e109eae16dffc603a1123a1eb9c66ed135"
 metafile = true
 
 [[files]]
+file = "mods/delight-lib.pw.toml"
+hash = "feb8ecbd9a619ca7d9dc00e2e21a2ff05744ef02a5647f3b359a5e9fae6157d1"
+metafile = true
+
+[[files]]
 file = "mods/dynamic-fps.pw.toml"
 hash = "4b17d4ef5dd3aece981665024cfeac12b88f869ca104ee276397543ef35b102b"
 metafile = true
@@ -251,7 +256,7 @@ metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "0598bd1828bea4bc97f6af58ececc9fb54c2a07a016270fab68beec0dd2e8234"
+hash = "9cfa72325233ca51dcc93aaea522c72a2934374ff913b94ac00103c86f242e87"
 metafile = true
 
 [[files]]
@@ -327,6 +332,11 @@ metafile = true
 [[files]]
 file = "mods/macaws-windows.pw.toml"
 hash = "e38a4b0cf9c503651706496837399e4a228bbf6a8bae1782e8ee20c07ed71113"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "8ce35af160c85de3faa5846ed78b28124db4b2cc41a7ca239a9a4664ef1fe0c3"
 metafile = true
 
 [[files]]

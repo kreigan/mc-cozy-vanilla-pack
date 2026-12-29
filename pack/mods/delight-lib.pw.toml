@@ -1,0 +1,13 @@
+name = "Delight Lib"
+filename = "delightlib-26.12.22-26.2-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rmDY6fYt/versions/66tlD6RI/delightlib-26.12.22-26.2-fabric.jar"
+hash-format = "sha512"
+hash = "989d0638ec1e504c642296807cd5d776b6f86c9bbcae57045d05f90aa90b6a287170bbdeec05294fd4f936400559afe8846c512523431af1b1bf1944cbfc5fbc"
+
+[update]
+[update.modrinth]
+mod-id = "rmDY6fYt"
+version = "66tlD6RI"
