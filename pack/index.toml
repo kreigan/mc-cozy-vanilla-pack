@@ -185,11 +185,6 @@ hash = "aad07f6496bbf478116eaa0e82fa7fbdd022ca755b392029193e1090d76716b3"
 metafile = true
 
 [[files]]
-file = "mods/crash-assistant.pw.toml"
-hash = "f7909025ba51d36c602efaf988449b66c1d44ab1bfce28ba7f0ad2806f077099"
-metafile = true
-
-[[files]]
 file = "mods/crate-delight.pw.toml"
 hash = "86cc3752618eb4c0350f28b9c1a2a21a2c20e67850fe9808ed011bae4b9104f6"
 metafile = true
