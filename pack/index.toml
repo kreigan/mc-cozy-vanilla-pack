@@ -69,6 +69,10 @@ file = "config/modpack_defaults/config/moreculling.toml"
 hash = "0aa6fc5bdb5d4276425b4885c3878403fa47cc5ed84a62a12ca7b93d873b64d6"
 
 [[files]]
+file = "config/modpack_defaults/config/paperdoll-client.toml"
+hash = "0cc4f75cfc2804e67c5b5275c4d57c55310e5ac2c406729fb4b4bcc7d213f7f7"
+
+[[files]]
 file = "config/modpack_defaults/config/reeses_sodium_options.json"
 hash = "6dbf38d3c870c6f03539f7ea8150833b41f89a6ca5b86bcd3ff0ef19d881fc83"
 
@@ -125,6 +129,11 @@ metafile = true
 [[files]]
 file = "mods/beautify-refabricated.pw.toml"
 hash = "3086ba86c0318d0c296e6b3496dc62c6534f1348464a6b263d4648fe870bc7ad"
+metafile = true
+
+[[files]]
+file = "mods/bedrock-coordinates.pw.toml"
+hash = "f5b9f39b4b6cdcf57920b881153a5d1895b55f70bb70e9cf46af66e3138fa566"
 metafile = true
 
 [[files]]
@@ -298,6 +307,11 @@ hash = "91ecd94661955cc5d785c021de60311462afac1e0b827e53a7f926c1f7131f99"
 metafile = true
 
 [[files]]
+file = "mods/held-item-info.pw.toml"
+hash = "aede27adfccb0044348fd31c31aaf33a7f7ef98cf430bbaed2077d310cbb33ff"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "640dda7b799a6ac12a7c78878faf1cfcaa5c8bd1bff5135a245c1bb1a968ca44"
 metafile = true
@@ -458,6 +472,11 @@ hash = "21aa3d956e22b5328be6749d2cf89cf21a227f54df76bbe1822f6f5f78216e56"
 metafile = true
 
 [[files]]
+file = "mods/paper-doll.pw.toml"
+hash = "d13c7aa6ed3467fe3a4fcea2d334e9f9eefed528004080e91d950a3d5cdadcf0"
+metafile = true
+
+[[files]]
 file = "mods/placeholder-api.pw.toml"
 hash = "aa73c5c61a2e26d7c8aeafca23504f4e34e9d34238fffe4613b6f314dfd35776"
 metafile = true
@@ -470,6 +489,16 @@ metafile = true
 [[files]]
 file = "mods/prickle.pw.toml"
 hash = "5b28d08bc464b988daafde0826385124a2c8818a3ac49af8a963d44f55457822"
+metafile = true
+
+[[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "35c3ff75bb251b754dc2510f88bc44d3f16b40327cc043f8d519d6d2d11cd586"
+metafile = true
+
+[[files]]
+file = "mods/reacharound.pw.toml"
+hash = "145abc1348a0f2f17fef74984a01f4d0b842718f54b036668019fbe05a736dea"
 metafile = true
 
 [[files]]

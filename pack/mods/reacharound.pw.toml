@@ -1,0 +1,13 @@
+name = "Reacharound"
+filename = "reacharound+26.3-1.4.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/r3VgI4QN/versions/KeOiBF6k/reacharound%2B26.3-1.4.2.jar"
+hash-format = "sha512"
+hash = "abcf7b3a0a29ef0a06f7f09d832371bc93fc17c84f158a01767849966b93d4212a31626db6b8be1f7a96a7fe9b932d92f0489218998cd696dcd651b154e53d59"
+
+[update]
+[update.modrinth]
+mod-id = "r3VgI4QN"
+version = "KeOiBF6k"

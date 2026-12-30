@@ -1,0 +1,13 @@
+name = "Bedrock Coordinates"
+filename = "BedrockCoordinates-mc26.3-1.8.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/kWN8VKQl/versions/JkBkWwnz/BedrockCoordinates-mc26.3-1.8.0.jar"
+hash-format = "sha512"
+hash = "4aa4dafd235964ace108e967f2c594cd534b8af1a401510b766ff035a9ac816ba5e928ddc76558a746565ea4ba925517eee0e076a3b850cd2ce84eec27bffde4"
+
+[update]
+[update.modrinth]
+mod-id = "kWN8VKQl"
+version = "JkBkWwnz"
