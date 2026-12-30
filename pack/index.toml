@@ -13,6 +13,10 @@ file = "config/modpack_defaults/config/bettergrass.json"
 hash = "8aaf74864043e08741cc3c60f3ffe0d9aaf1fe757f111bb41064fb580d25bdf1"
 
 [[files]]
+file = "config/modpack_defaults/config/biomesoplenty/generation.toml"
+hash = "8def669724bee176ecb6a2dd770a0c9e1a344d621ab46111c5a1765705281097"
+
+[[files]]
 file = "config/modpack_defaults/config/capes.json5"
 hash = "d987907c29595f952356d358ca348c9f8df9e0e416013c647648e841d5e49927"
 
@@ -79,6 +83,10 @@ hash = "cb0a666a09b7274b20f1266e5b47df5900625acdfb3b213a2d5ea82804cbc07f"
 [[files]]
 file = "config/modpack_defaults/config/sodium-shadowy-path-blocks-options.json"
 hash = "4773ede8076bdbcfb6b8ea3de058a56120aa7438ee6b25de297c10aa8f5ce393"
+
+[[files]]
+file = "config/modpack_defaults/config/terrablender.toml"
+hash = "6baef3d46efcb52835712ffdc0b63f4b1ff18a8e873fb3f9dbf73b93bc59eac0"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
