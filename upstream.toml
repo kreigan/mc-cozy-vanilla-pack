@@ -1,0 +1,42 @@
+[upstream]
+repo = "https://github.com/Fabulously-Optimized/fabulously-optimized.git"
+cache_dir = ".cache/fo"
+# Last synced FO Git tag (used as the 3-way merge base for configs and removal tracking).
+ref = "v15.0.0"
+
+[config_map]
+# Longest-prefix rules mapping FO paths (under Packwiz/<mc>/) to local pack/ paths.
+"config/modpack_defaults/config/" = "config/"
+"config/modpack_defaults/options.txt" = "config/defaultoptions/options.txt"
+"config/" = "config/"
+
+[exclude]
+# Modrinth mod-ids or file stems (e.g. "animatica") to ignore when syncing from FO.
+mods = [
+    "Chat_Reporting_Helper",
+    "Translations_for_Sodium",
+    "animatica",
+    "cape-provider",
+    "controlify",
+    "e4mc",
+    "fastquit",
+    "main_menu_credits",
+    "optigui",
+    "puzzle",
+    "renice-shot",
+    "skyboxify",
+]
+# Local pack-relative config paths or globs (e.g. "config/isxander-main-menu-credits.json") to ignore.
+configs = [
+    "config/cape-provider/config.json",
+    "config/crash_assistant/config.toml",
+    "config/crash_assistant/crash_assistant_localization_overrides/*",
+    "config/crash_assistant/scripts/log_analysis/blame-mods.jexl",
+    "config/defaultoptions/options.txt",
+    "config/fabric_loader_dependencies.json",
+    "config/fastquit.toml",
+    "config/iris.properties",
+    "config/isxander-main-menu-credits.json",
+    "config/modpack_defaults/debug-profile.json",
+    "config/renice-shot.properties",
+]

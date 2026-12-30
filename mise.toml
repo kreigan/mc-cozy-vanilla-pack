@@ -14,6 +14,30 @@ description = "Run packwiz inside pack/"
 dir = "pack"
 run = "packwiz"
 
+[tasks."upstream:status"]
+description = "Compare pack/ against Fabulously Optimized upstream"
+run = "python3 scripts/upstream.py status"
+
+[tasks."upstream:tags"]
+description = "List Fabulously Optimized tags for the current MC version"
+run = "python3 scripts/upstream.py tags"
+
+[tasks."upstream:review"]
+description = "Interactively review and pull mods/configs from Fabulously Optimized"
+run = "python3 scripts/upstream.py review"
+
+[tasks."upstream:pull"]
+description = "Selectively pull mods or configs from Fabulously Optimized"
+run = "python3 scripts/upstream.py pull"
+
+[tasks."upstream:exclude"]
+description = "Add FO mods or configs to upstream.toml exclude list"
+run = "python3 scripts/upstream.py exclude"
+
+[tasks."upstream:mark"]
+description = "Mark the current FO tag as synced baseline in upstream.toml"
+run = "python3 scripts/upstream.py mark"
+
 [tasks.lint]
 description = "Run ruff linter and formatter checks"
 run = [
