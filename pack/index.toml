@@ -94,7 +94,7 @@ hash = "6baef3d46efcb52835712ffdc0b63f4b1ff18a8e873fb3f9dbf73b93bc59eac0"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "7c7067bb2fbb6bb247aeb68ab47c09c7e04a83a67c5e42aea485efa38f095806"
+hash = "6b335402a4b55d795dcab863f4ae9acb8e6001a741aad324705791b0c5b5d7b6"
 
 [[files]]
 file = "mods/3d-placeable-food.pw.toml"
