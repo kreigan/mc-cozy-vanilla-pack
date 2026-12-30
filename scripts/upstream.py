@@ -18,11 +18,6 @@ from typing import Any, cast
 
 DEFAULT_REPO = "https://github.com/Fabulously-Optimized/fabulously-optimized.git"
 DEFAULT_CACHE_DIR = ".cache/fo"
-DEFAULT_CONFIG_MAP = {
-    "config/modpack_defaults/config/": "config/",
-    "config/modpack_defaults/options.txt": "config/defaultoptions/options.txt",
-    "config/": "config/",
-}
 MANAGED_META_DIRS = ("mods", "resourcepacks", "shaderpacks", "datapacks")
 
 ANSI_RED = "\033[91m"
@@ -44,7 +39,6 @@ class UpstreamConfig:
     repo: str
     cache_dir: pathlib.Path
     ref: str
-    config_map: dict[str, str]
     exclude_mods: list[str]
     exclude_configs: list[str]
 
@@ -64,13 +58,6 @@ class MetaItem:
 
 
 @dataclasses.dataclass(frozen=True)
-class ConfigEntry:
-    local_path: str  # e.g. "config/BBEConfig.json" (relative to pack/)
-    fo_path: str  # e.g. "config/modpack_defaults/config/BBEConfig.json"
-    content: bytes
-
-
-@dataclasses.dataclass(frozen=True)
 class SharedModDiff:
     local: MetaItem
     fo: MetaItem
@@ -81,7 +68,6 @@ class SharedModDiff:
 @dataclasses.dataclass(frozen=True)
 class ConfigDiff:
     local_path: str
-    fo_path: str | None
     kind: str  # "new", "changed", "differs", "removed"
     base_bytes: bytes | None
     local_bytes: bytes | None
@@ -123,14 +109,12 @@ def load_upstream_config(
             repo=DEFAULT_REPO,
             cache_dir=(root / DEFAULT_CACHE_DIR).resolve(),
             ref="",
-            config_map=dict(DEFAULT_CONFIG_MAP),
             exclude_mods=[],
             exclude_configs=[],
         )
 
     data = tomllib.loads(cfg_path.read_text(encoding="utf-8"))
     upstream = cast("dict[str, Any]", data.get("upstream", {}))
-    cfg_map_raw = cast("dict[str, Any]", data.get("config_map", {}))
     exclude = cast("dict[str, Any]", data.get("exclude", {}))
 
     repo = str(upstream.get("repo", DEFAULT_REPO))
@@ -141,11 +125,6 @@ def load_upstream_config(
         else (cfg_path.parent / cache_rel)
     ).resolve()
     ref = str(upstream.get("ref", "")).strip()
-    config_map = (
-        {str(k): str(v) for k, v in cfg_map_raw.items()}
-        if cfg_map_raw
-        else dict(DEFAULT_CONFIG_MAP)
-    )
     exclude_mods = [str(x) for x in cast("list[Any]", exclude.get("mods", []))]
     exclude_configs = [str(x) for x in cast("list[Any]", exclude.get("configs", []))]
 
@@ -154,7 +133,6 @@ def load_upstream_config(
         repo=repo,
         cache_dir=cache_dir,
         ref=ref,
-        config_map=config_map,
         exclude_mods=exclude_mods,
         exclude_configs=exclude_configs,
     )
@@ -178,19 +156,9 @@ def save_upstream_config(cfg: UpstreamConfig, root: pathlib.Path) -> None:
         "# Last synced FO Git tag (used as the 3-way merge base for configs and removal tracking).",
         f"ref = {_toml_quote(cfg.ref)}",
         "",
-        "[config_map]",
-        "# Longest-prefix rules mapping FO paths (under Packwiz/<mc>/) to local pack/ paths.",
+        "[exclude]",
+        '# Modrinth mod-ids or file stems (e.g. "animatica") to ignore when syncing from FO.',
     ]
-    for src, dst in cfg.config_map.items():
-        lines.append(f"{_toml_quote(src)} = {_toml_quote(dst)}")
-
-    lines.extend(
-        [
-            "",
-            "[exclude]",
-            '# Modrinth mod-ids or file stems (e.g. "animatica") to ignore when syncing from FO.',
-        ]
-    )
     if cfg.exclude_mods:
         lines.append("mods = [")
         lines.extend(f"    {_toml_quote(m)}," for m in sorted(set(cfg.exclude_mods)))
@@ -477,43 +445,28 @@ def load_local_pack(
         elif rel.startswith("config/"):
             configs[rel] = raw
 
-    # Also include any untracked local config files under pack/config/ (excluding pack/config/FO/).
+    # Also include any untracked local config files under pack/config/.
     cfg_root = pack_dir / "config"
     if cfg_root.is_dir():
         for p in sorted(cfg_root.rglob("*")):
             if not p.is_file():
                 continue
             rel = p.relative_to(pack_dir).as_posix()
-            if rel.startswith("config/FO/") or rel in configs:
+            if rel in configs:
                 continue
             configs[rel] = p.read_bytes()
 
     return mc_version, metas, configs
 
 
-def map_fo_config_path(fo_rel: str, config_map: dict[str, str]) -> str | None:
-    if not fo_rel.startswith("config/"):
-        return None
-    # Match longest rule first.
-    for src in sorted(config_map, key=len, reverse=True):
-        dst = config_map[src]
-        if src.endswith("/"):
-            if fo_rel.startswith(src):
-                return dst + fo_rel[len(src) :]
-        elif fo_rel == src:
-            return dst
-    return None
-
-
 def load_fo_snapshot(
     cache_dir: pathlib.Path,
     ref: str,
     mc_version: str,
-    config_map: dict[str, str],
-) -> tuple[dict[str, MetaItem], dict[str, ConfigEntry]]:
+) -> tuple[dict[str, MetaItem], dict[str, bytes]]:
     blobs = read_git_tree_blobs(cache_dir, ref, f"Packwiz/{mc_version}")
     metas: dict[str, MetaItem] = {}
-    configs: dict[str, ConfigEntry] = {}
+    configs: dict[str, bytes] = {}
 
     for rel, raw in sorted(blobs.items()):
         if rel.endswith(".pw.toml"):
@@ -521,12 +474,8 @@ def load_fo_snapshot(
             if item:
                 metas[item.mod_key] = item
             continue
-        mapped = map_fo_config_path(rel, config_map)
-        if mapped:
-            # Prefer direct config/ over modpack_defaults/ only if both map to the same destination.
-            if mapped in configs and rel.startswith("config/modpack_defaults/"):
-                continue
-            configs[mapped] = ConfigEntry(local_path=mapped, fo_path=rel, content=raw)
+        if rel.startswith("config/"):
+            configs[rel] = raw
 
     return metas, configs
 
@@ -553,14 +502,14 @@ def build_sync_plan(
 ) -> SyncPlan:
     _, local_metas, local_configs = load_local_pack(pack_dir)
     fo_target_metas, fo_target_configs = load_fo_snapshot(
-        cfg.cache_dir, target_ref, mc_version, cfg.config_map
+        cfg.cache_dir, target_ref, mc_version
     )
 
     fo_base_metas: dict[str, MetaItem] = {}
-    fo_base_configs: dict[str, ConfigEntry] = {}
+    fo_base_configs: dict[str, bytes] = {}
     if cfg.ref:
         fo_base_metas, fo_base_configs = load_fo_snapshot(
-            cfg.cache_dir, cfg.ref, mc_version, cfg.config_map
+            cfg.cache_dir, cfg.ref, mc_version
         )
 
     shared_updates: list[SharedModDiff] = []
@@ -609,30 +558,26 @@ def build_sync_plan(
             excluded_configs.append(local_path)
             continue
 
-        base_entry = fo_base_configs.get(local_path)
-        target_entry = fo_target_configs.get(local_path)
+        base_bytes = fo_base_configs.get(local_path)
+        target_bytes = fo_target_configs.get(local_path)
         local_bytes = local_configs.get(local_path)
 
-        if target_entry and local_bytes is None:
+        if target_bytes is not None and local_bytes is None:
             config_diffs.append(
                 ConfigDiff(
                     local_path=local_path,
-                    fo_path=target_entry.fo_path,
                     kind="new",
-                    base_bytes=base_entry.content if base_entry else None,
+                    base_bytes=base_bytes,
                     local_bytes=None,
-                    target_bytes=target_entry.content,
+                    target_bytes=target_bytes,
                 )
             )
-        elif target_entry and local_bytes is not None:
-            if local_bytes == target_entry.content:
+        elif target_bytes is not None and local_bytes is not None:
+            if local_bytes == target_bytes:
                 continue
             if cfg.ref:
                 # 3-way aware: only flag if FO actually changed this file since base_ref.
-                if (
-                    base_entry is not None
-                    and base_entry.content == target_entry.content
-                ):
+                if base_bytes is not None and base_bytes == target_bytes:
                     continue
                 kind = "changed"
             else:
@@ -640,20 +585,20 @@ def build_sync_plan(
             config_diffs.append(
                 ConfigDiff(
                     local_path=local_path,
-                    fo_path=target_entry.fo_path,
                     kind=kind,
-                    base_bytes=base_entry.content if base_entry else None,
+                    base_bytes=base_bytes,
                     local_bytes=local_bytes,
-                    target_bytes=target_entry.content,
+                    target_bytes=target_bytes,
                 )
             )
-        elif not target_entry and base_entry and local_bytes is not None:
+        elif (
+            target_bytes is None and base_bytes is not None and local_bytes is not None
+        ):
             config_diffs.append(
                 ConfigDiff(
                     local_path=local_path,
-                    fo_path=None,
                     kind="removed",
-                    base_bytes=base_entry.content,
+                    base_bytes=base_bytes,
                     local_bytes=local_bytes,
                     target_bytes=None,
                 )
@@ -878,7 +823,7 @@ def print_config_diff(cdiff: ConfigDiff, target_ref: str, *, use_color: bool) ->
             left_lines,
             target_lines,
             fromfile=f"{left_label}:{cdiff.local_path}",
-            tofile=f"FO({target_ref}):{cdiff.fo_path or cdiff.local_path}",
+            tofile=f"FO({target_ref}):{cdiff.local_path}",
             n=3,
         )
     )
@@ -929,14 +874,23 @@ def match_mod_query(query: str, items: list[MetaItem]) -> MetaItem | None:
     return None
 
 
-def match_config_query(query: str, diffs: list[ConfigDiff]) -> ConfigDiff | None:
+def _config_path_matches(path: str, query: str) -> bool:
     q = query.lstrip("./")
+    return (
+        path
+        in (
+            q,
+            f"config/{q}",
+            f"config/modpack_defaults/{q}",
+            f"config/modpack_defaults/config/{q}",
+        )
+        or pathlib.PurePosixPath(path).name == q
+    )
+
+
+def match_config_query(query: str, diffs: list[ConfigDiff]) -> ConfigDiff | None:
     for cdiff in diffs:
-        if (
-            cdiff.local_path == q
-            or cdiff.local_path == f"config/{q}"
-            or pathlib.PurePosixPath(cdiff.local_path).name == q
-        ):
+        if _config_path_matches(cdiff.local_path, query):
             return cdiff
     return None
 
@@ -1355,7 +1309,7 @@ def run(argv: list[str] | None = None) -> int:
             if fo_item is None:
                 # Also check up-to-date FO mods in case user explicitly requested one.
                 fo_all_snapshot, _ = load_fo_snapshot(
-                    cfg.cache_dir, target_ref, mc_version, cfg.config_map
+                    cfg.cache_dir, target_ref, mc_version
                 )
                 fo_item = match_mod_query(query, list(fo_all_snapshot.values()))
             if fo_item is None:
@@ -1369,20 +1323,16 @@ def run(argv: list[str] | None = None) -> int:
         for query in args.config_file:
             cdiff = match_config_query(query, plan.config_diffs)
             if cdiff is None:
-                _, fo_cfgs = load_fo_snapshot(
-                    cfg.cache_dir, target_ref, mc_version, cfg.config_map
-                )
+                _, fo_cfgs = load_fo_snapshot(cfg.cache_dir, target_ref, mc_version)
                 _, _, local_cfgs = load_local_pack(pack_dir)
-                q = query.lstrip("./")
-                for lp, entry in fo_cfgs.items():
-                    if lp in (q, f"config/{q}") or pathlib.PurePosixPath(lp).name == q:
+                for lp, content in fo_cfgs.items():
+                    if _config_path_matches(lp, query):
                         cdiff = ConfigDiff(
                             local_path=lp,
-                            fo_path=entry.fo_path,
                             kind="differs" if lp in local_cfgs else "new",
                             base_bytes=None,
                             local_bytes=local_cfgs.get(lp),
-                            target_bytes=entry.content,
+                            target_bytes=content,
                         )
                         break
             if cdiff is None:

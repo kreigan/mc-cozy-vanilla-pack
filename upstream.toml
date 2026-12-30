@@ -4,12 +4,6 @@ cache_dir = ".cache/fo"
 # Last synced FO Git tag (used as the 3-way merge base for configs and removal tracking).
 ref = "v15.0.0"
 
-[config_map]
-# Longest-prefix rules mapping FO paths (under Packwiz/<mc>/) to local pack/ paths.
-"config/modpack_defaults/config/" = "config/"
-"config/modpack_defaults/options.txt" = "config/defaultoptions/options.txt"
-"config/" = "config/"
-
 [exclude]
 # Modrinth mod-ids or file stems (e.g. "animatica") to ignore when syncing from FO.
 mods = [
@@ -28,15 +22,20 @@ mods = [
 ]
 # Local pack-relative config paths or globs (e.g. "config/isxander-main-menu-credits.json") to ignore.
 configs = [
-    "config/cape-provider/config.json",
     "config/crash_assistant/config.toml",
     "config/crash_assistant/crash_assistant_localization_overrides/*",
     "config/crash_assistant/scripts/log_analysis/blame-mods.jexl",
-    "config/defaultoptions/options.txt",
     "config/fabric_loader_dependencies.json",
-    "config/fastquit.toml",
-    "config/iris.properties",
     "config/isxander-main-menu-credits.json",
+    "config/modpack_defaults/config/cape-provider/config.json",
+    "config/modpack_defaults/config/crash_assistant/config.toml",
+    "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/*",
+    "config/modpack_defaults/config/crash_assistant/scripts/log_analysis/blame-mods.jexl",
+    "config/modpack_defaults/config/fabric_loader_dependencies.json",
+    "config/modpack_defaults/config/fastquit.toml",
+    "config/modpack_defaults/config/iris.properties",
+    "config/modpack_defaults/config/isxander-main-menu-credits.json",
+    "config/modpack_defaults/config/renice-shot.properties",
     "config/modpack_defaults/debug-profile.json",
-    "config/renice-shot.properties",
+    "config/modpack_defaults/options.txt",
 ]
